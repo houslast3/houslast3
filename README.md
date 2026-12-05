@@ -17,7 +17,7 @@
 </p>
 
 <p>
-  <a href="#-projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-28-22c55e?style=flat-square&labelColor=0d1117" alt="Projetos"/></a>
+  <a href="#-projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-31-22c55e?style=flat-square&labelColor=0d1117" alt="Projetos"/></a>
   <a href="#-sensores-iot-e-esp32"><img src="https://img.shields.io/badge/Hardware-ESP32%20%7C%20ESP8266%20%7C%20GSM%20%7C%20LTE-22c55e?style=flat-square&labelColor=0d1117" alt="Hardware"/></a>
   <a href="#-simula%C3%A7%C3%B5es-engines-e-matem%C3%A1tica"><img src="https://img.shields.io/badge/Simula%C3%A7%C3%A3o-engines%20%7C%20f%C3%ADsica%20%7C%20GPU-22c55e?style=flat-square&labelColor=0d1117" alt="Simulação"/></a>
 </p>
@@ -249,6 +249,55 @@ propulsão em JavaScript.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/houslast3/Circuit-Simulator">
+  <img src="https://raw.githubusercontent.com/houslast3/Circuit-Simulator/main/figures/00-landing.png" width="100%" alt="Circuit-Simulator"/>
+</a>
+
+### 🔌 [Circuit-Simulator (CircuitoLab)](https://github.com/houslast3/Circuit-Simulator)
+
+Simulador de circuitos, PCB e firmware Arduino/ESP32 com osciloscópio ao vivo,
+autoroteamento e exportação Gerber.
+
+`HTML` `JavaScript` `Circuitos`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/houslast3/symbolic-regression-software-rust">
+  <img src="https://raw.githubusercontent.com/houslast3/symbolic-regression-software-rust/main/docs/images/01-dashboard.png" width="100%" alt="DataForge"/>
+</a>
+
+### 📊 [DataForge — Regressão Simbólica (Rust)](https://github.com/houslast3/symbolic-regression-software-rust)
+
+Explorador de dados + regressão simbólica + redes neurais em executável nativo
+Rust + egui (CSV, Parquet, JSON, CLI headless).
+
+`Rust` `egui` `Regressão simbólica`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/houslast3/postfire-trophic-simulator">
+  <img src="https://raw.githubusercontent.com/houslast3/postfire-trophic-simulator/main/docs/prints/01-mapa-previsao.png" width="100%" alt="Fogo Amazônia"/>
+</a>
+
+### 🔥 [Fogo Amazônia — Simulador Pós-Fogo](https://github.com/houslast3/postfire-trophic-simulator)
+
+Simulador de deslocamento de espécies por fogo na Amazônia: dados públicos,
+regressão simbólica + crista e propagação demográfica.
+
+`PHP` `JavaScript` `Ecologia`
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -312,6 +361,7 @@ propulsão em JavaScript.
 | [**GEO-HYBRI**](https://github.com/houslast3/GEO-HYBRI) | `Python` | Avaliação de liquefação *physics-informed* + interpretação geotécnica |
 | [**corrosionEYE**](https://github.com/houslast3/corrosionEYE) | `JavaScript` | Análise de corrosão em página web |
 | [**VIUrb-7**](https://github.com/houslast3/VIUrb-7) | `HTML` | Projeto urbano/ambiental VIUrb-7 |
+| [**postfire-trophic-simulator**](https://github.com/houslast3/postfire-trophic-simulator) | `PHP` `JavaScript` | Fogo Amazônia: simulador de deslocamento de espécies por fogo (dados públicos, regressão, demografia) |
 
 ---
 
@@ -323,6 +373,50 @@ propulsão em JavaScript.
 | [**esp32-web-plc**](https://github.com/houslast3/esp32-web-plc) | `C++` | IDE web + HMI embarcada no próprio ESP32 |
 | [**app-android-comunication-wifi-udp-https-or-bluetooh-**](https://github.com/houslast3/app-android-comunication-wifi-udp-https-or-bluetooh-) | `HTML` `Android` | App Android para falar com hardware por UDP, HTTPS ou Bluetooth |
 | [**ladder-arduino-**](https://github.com/houslast3/ladder-arduino-) | `JavaScript` | Editor de lógica ladder para Arduino |
+| [**Circuit-Simulator**](https://github.com/houslast3/Circuit-Simulator) | `HTML` `JavaScript` | CircuitoLab: simulador de circuitos, PCB, firmware Arduino/ESP32 e osciloscópio |
+| [**symbolic-regression-software-rust**](https://github.com/houslast3/symbolic-regression-software-rust) | `Rust` `egui` | DataForge: explorador de dados + regressão simbólica + redes neurais em executável nativo |
+
+---
+
+## 📦 Repositórios (atualizado automaticamente)
+
+<!-- PROJECTS:START -->
+<!-- Esta seção é regenerada automaticamente pelo workflow .github/workflows/update-readme.yml -->
+
+| Projeto | Imagem | Descrição |
+|---|---|---|
+| [**symbolic-regression-software-rust**](https://github.com/houslast3/symbolic-regression-software-rust) | ![](https://raw.githubusercontent.com/houslast3/symbolic-regression-software-rust/main/docs/images/01-dashboard.png) | — |
+| [**postfire-trophic-simulator**](https://github.com/houslast3/postfire-trophic-simulator) | ![](https://raw.githubusercontent.com/houslast3/postfire-trophic-simulator/main/docs/prints/01-mapa-previsao.png) | — |
+| [**Circuit-Simulator**](https://github.com/houslast3/Circuit-Simulator) | ![](https://raw.githubusercontent.com/houslast3/Circuit-Simulator/main/figures/00-landing.png) | — |
+| [**matsim**](https://github.com/houslast3/matsim) | ![](https://raw.githubusercontent.com/houslast3/matsim/main/figuras/interface-inicial.png) | math simulation 3d 2d and vector  in web page |
+| [**VortexCut_video_editor**](https://github.com/houslast3/VortexCut_video_editor) | ![](https://raw.githubusercontent.com/houslast3/VortexCut_video_editor/main/screenshots/editor.png) | editor video free |
+| [**esp32-web-plc**](https://github.com/houslast3/esp32-web-plc) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | Single-file ESP32 Web IDE, deterministic Q16.16 VM, drag-and-drop HMI dashboard, ESP-NOW self-healing mesh, and TagoIO cloud integration. |
+| [**85.30-GFLOPS-Single-Core-FP32-Matrix-Multiplication-on-AMD-Zen-3**](https://github.com/houslast3/85.30-GFLOPS-Single-Core-FP32-Matrix-Multiplication-on-AMD-Zen-3) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**Navier-Stokes-simulador**](https://github.com/houslast3/Navier-Stokes-simulador) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**Simulator-medical-neuro**](https://github.com/houslast3/Simulator-medical-neuro) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**simulador-medicamentos-ps-quicos-fobias-sociais-**](https://github.com/houslast3/simulador-medicamentos-ps-quicos-fobias-sociais-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**Whole-Brain-Simulation-86B-Neurons-on-a-Single-Consumer-GPU**](https://github.com/houslast3/Whole-Brain-Simulation-86B-Neurons-on-a-Single-Consumer-GPU) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | Simulating 86 billion neurons and 50+ years of Alzheimer’s disease on an 8GB RTX 4060 using mean-field mathematics and zero precision loss. |
+| [**app-android-comunication-wifi-udp-https-or-bluetooh-**](https://github.com/houslast3/app-android-comunication-wifi-udp-https-or-bluetooh-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**GEO-HYBRI**](https://github.com/houslast3/GEO-HYBRI) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | A Physics-Informed Python Framework for Liquefaction Potential Assessment and Integrated Geotechnical Interpretation |
+| [**VIUrb-7**](https://github.com/houslast3/VIUrb-7) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**M-dulo-A7670SA-4G-LTE-GPS**](https://github.com/houslast3/M-dulo-A7670SA-4G-LTE-GPS) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**How-I-Squeezed-31.9-TFLOPS-out-of-an-RTX-4060-Beating-cuBLAS-by-14-**](https://github.com/houslast3/How-I-Squeezed-31.9-TFLOPS-out-of-an-RTX-4060-Beating-cuBLAS-by-14-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**sistema**](https://github.com/houslast3/sistema) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**Theoretical-Memory-Bandwidth-TEST-WIN64**](https://github.com/houslast3/Theoretical-Memory-Bandwidth-TEST-WIN64) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**modelos-chuva-detector-bme280-esp32**](https://github.com/houslast3/modelos-chuva-detector-bme280-esp32) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**Simulador-de-foguete-**](https://github.com/houslast3/Simulador-de-foguete-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | Simulador de foguete |
+| [**SMS-Based-Remote-Monitoring-**](https://github.com/houslast3/SMS-Based-Remote-Monitoring-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | SMS-Based Remote Monitoring and Control System for Flame and Gas Leak Detection Using Arduino and GSM Technology |
+| [**esp32_pm_monitor**](https://github.com/houslast3/esp32_pm_monitor) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | esp32_pm_monitor |
+| [**esp32_psychological_efficiency_monitor**](https://github.com/houslast3/esp32_psychological_efficiency_monitor) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | esp32_psychological_efficiency_monitor |
+| [**esp32ATU**](https://github.com/houslast3/esp32ATU) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**ESP32-2432S028R-Display-**](https://github.com/houslast3/ESP32-2432S028R-Display-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | biblioteca para Display ESP32-2432S028R CYD |
+| [**ESP8266-wifi-all-sensor-thingspeak**](https://github.com/houslast3/ESP8266-wifi-all-sensor-thingspeak) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**ladder-arduino-**](https://github.com/houslast3/ladder-arduino-) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**ESP32-temperature-and-humidity-control-cicles-web-program**](https://github.com/houslast3/ESP32-temperature-and-humidity-control-cicles-web-program) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+| [**corrosionEYE**](https://github.com/houslast3/corrosionEYE) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | analisys for corrosion in web page |
+| [**automixing**](https://github.com/houslast3/automixing) | ![](https://raw.githubusercontent.com/houslast3/houslast3/main/assets/banner.jpg) | — |
+
+<!-- PROJECTS:END -->
 
 ---
 
